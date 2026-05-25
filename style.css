@@ -1,0 +1,475 @@
+/* =========================
+   RESET DASAR
+========================= */
+*{
+    margin: 0; 
+    /* Menghilangkan jarak luar bawaan browser */
+
+    padding: 0; 
+    /* Menghilangkan jarak dalam bawaan browser */
+
+    box-sizing: border-box; 
+    /* Agar ukuran elemen lebih rapi */
+
+    font-family: Arial, sans-serif; 
+    /* Mengatur font utama website */
+}
+
+/* =========================
+   BODY / LATAR WEBSITE
+========================= */
+body{
+    background-color: #ffb4cd; 
+    /* Warna background halaman */
+
+    color: #333; 
+    /* Warna teks utama */
+
+    line-height: 1.6; 
+    /* Jarak antar baris teks */
+    
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+header{
+    background: linear-gradient(135deg, #fc568d, #fc568d);
+    /* Background header pink */
+
+    padding: 15px 40px;
+    /* Jarak isi navbar */
+
+    position: sticky;
+    /* Navbar tetap di atas saat discroll */
+
+    top: 0;
+    /* Posisi navbar paling atas */
+
+    z-index: 1000;
+    /* Agar navbar berada di lapisan paling atas */
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    /* Bayangan navbar */
+}
+
+/* Isi navbar */
+nav{
+    display: flex;
+    /* Membuat isi navbar sejajar */
+
+    justify-content: space-between;
+    /* Memberi jarak kanan dan kiri */
+
+    align-items: center;
+    /* Membuat isi rata tengah vertikal */
+
+    flex-wrap: wrap;
+    /* Responsive saat layar kecil */
+}
+
+/* Judul website */
+nav h1{
+    color: white;
+    /* Warna tulisan */
+
+    font-size: 28px;
+    /* Ukuran judul */
+}
+
+/* Menu navbar */
+.menu{
+    display: flex;
+    /* Membuat menu sejajar */
+
+    flex-wrap: wrap;
+    /* Responsive */
+}
+
+/* Link navbar */
+nav a{
+    color: white;
+    /* Warna link */
+
+    text-decoration: none;
+    /* Menghilangkan garis bawah */
+
+    margin-left: 20px;
+    /* Jarak antar menu */
+
+    font-weight: bold;
+    /* Menebalkan tulisan */
+
+    transition: 0.3s;
+    /* Efek animasi halus */
+}
+
+/* Hover navbar */
+nav a:hover{
+    color: yellow;
+    /* Warna berubah saat disentuh cursor */
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero{
+    height: 90vh;
+    /* Tinggi hero hampir full layar */
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    /* Overlay gelap */
+
+    url("Assets/Kantor KepDes.jpg");
+    /* Gambar background */
+
+    background-position: center;
+    /* Posisi gambar di tengah */
+
+    background-size: cover;
+    /* Gambar memenuhi area */
+
+    background-repeat: no-repeat;
+    /* Gambar tidak diulang */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Isi hero berada di tengah */
+
+    text-align: center;
+    /* Teks rata tengah */
+
+    color: white;
+    /* Warna teks */
+
+    padding: 20px;
+    /* Jarak isi */
+}
+
+/* Isi hero */
+.hero-content{
+    max-width: 700px;
+    /* Lebar maksimal isi hero */
+}
+
+/* Judul hero */
+.hero-content h2{
+    font-size: 50px;
+    /* Ukuran judul */
+
+    margin-bottom: 15px;
+    /* Jarak bawah */
+}
+
+/* Paragraf hero */
+.hero-content p{
+    font-size: 20px;
+    /* Ukuran teks */
+
+    margin-bottom: 25px;
+    /* Jarak bawah */
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn{
+    display: inline-block;
+    /* Agar tombol bisa diberi ukuran */
+
+    background: yellow;
+    /* Warna tombol */
+
+    color: #333;
+    /* Warna teks tombol */
+
+    padding: 12px 25px;
+    /* Ukuran tombol */
+
+    border-radius: 30px;
+    /* Membuat tombol oval */
+
+    text-decoration: none;
+    /* Menghilangkan garis bawah */
+
+    font-weight: bold;
+    /* Tulisan tebal */
+
+    transition: 0.3s;
+    /* Efek animasi */
+}
+
+/* Hover tombol */
+.btn:hover{
+    background: white;
+    /* Warna berubah saat disentuh */
+
+    transform: scale(1.05);
+    /* Tombol sedikit membesar */
+}
+
+/* =========================
+   SECTION UMUM
+========================= */
+section{
+    padding: 70px 50px;
+    /* Jarak isi section */
+}
+
+/* Judul section */
+.section-title{
+    text-align: center;
+    /* Judul rata tengah */
+
+    margin-bottom: 40px;
+    /* Jarak bawah */
+}
+
+/* Teks judul */
+.section-title h2{
+    font-size: 35px;
+    /* Ukuran judul */
+
+    color: #fc568d;
+    /* Warna judul */
+}
+
+/* =========================
+   PROFIL / INFORMASI
+========================= */
+.informasi{
+    display: flex;
+    /* Membuat gambar dan teks sejajar */
+
+    gap: 30px;
+    /* Jarak antar elemen */
+
+    flex-wrap: wrap;
+    /* Responsive */
+
+    align-items: center;
+    /* Rata tengah vertikal */
+}
+
+/* Gambar profil */
+.informasi img{
+    width: 100%;
+    /* Lebar penuh */
+
+    max-width: 450px;
+    /* Lebar maksimal gambar */
+
+    border-radius: 20px;
+    /* Sudut melengkung */
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    /* Bayangan gambar */
+}
+
+/* Text profil */
+.info-text{
+    flex: 1;
+    /* Menyesuaikan ruang */
+}
+
+/* Judul text */
+.info-text h3{
+    color: #fc568d;
+    /* Warna judul */
+
+    margin-bottom: 15px;
+    /* Jarak bawah */
+
+    font-size: 28px;
+    /* Ukuran judul */
+}
+
+/* Paragraf */
+.info-text p{
+    margin-bottom: 15px;
+    /* Jarak bawah */
+
+    text-align: justify;
+    /* Teks rata kanan kiri */
+}
+
+/* =========================
+   CARD SECTION
+========================= */
+
+/* Kotak putih besar */
+.cards{
+    display: flex;
+    /* Membuat card sejajar */
+
+    justify-content: space-between;
+    /* Posisi kiri dan kanan */
+
+    align-items: center;
+    /* Rata tengah vertikal */
+
+    gap: 30px;
+    /* Jarak antar card */
+
+    background: white;
+    /* Warna background */
+
+    padding: 40px;
+    /* Jarak isi */
+
+    border-radius: 20px;
+    /* Sudut melengkung */
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    /* Bayangan */
+
+    flex-wrap: wrap;
+    /* Responsive */
+}
+
+/* Isi card */
+.card{
+    flex: 1;
+    /* Ukuran card menyesuaikan */
+
+    min-width: 250px;
+    /* Lebar minimal */
+
+    text-align: center;
+    /* Teks rata tengah */
+
+    transition: 0.3s;
+    /* Animasi halus */
+}
+
+/* Hover card */
+.card:hover{
+    transform: translateY(-5px);
+    /* Card naik sedikit */
+}
+
+/* Gambar card */
+.card img{
+    width: 100%;
+    /* Lebar gambar penuh */
+
+    border-radius: 10px;
+    /* Sudut gambar */
+
+    margin-bottom: 15px;
+    /* Jarak bawah */
+}
+
+/* Judul card */
+.card h3{
+    color: #fc568d;
+    /* Warna judul */
+
+    margin-bottom: 15px;
+    /* Jarak bawah */
+}
+
+/* Text card */
+.card p{
+    margin-bottom: 20px;
+    /* Jarak bawah */
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+    
+    background: #fc568d;
+    /* Warna footer */
+
+    color: white;
+    /* Warna teks */
+
+    text-align: center;
+    /* Teks rata tengah */
+
+    padding: 20px;
+    /* Jarak isi footer */
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+@media(max-width: 768px){
+
+    /* Navbar vertikal */
+    nav{
+        flex-direction: column;
+        /* Navbar menjadi ke bawah */
+
+        text-align: center;
+        /* Teks rata tengah */
+    }
+
+    /* Menu navbar */
+    .menu{
+        justify-content: center;
+        /* Menu rata tengah */
+
+        margin-top: 10px;
+        /* Jarak atas */
+    }
+
+    /* Link navbar */
+    nav a{
+        margin: 10px;
+        /* Jarak antar menu */
+    }
+
+    /* Hero */
+    .hero{
+        height: 80vh;
+        /* Tinggi hero diperkecil */
+    }
+
+    /* Judul hero */
+    .hero-content h2{
+        font-size: 35px;
+        /* Ukuran judul diperkecil */
+    }
+
+    /* Text hero */
+    .hero-content p{
+        font-size: 18px;
+        /* Ukuran teks diperkecil */
+    }
+
+    /* Section */
+    section{
+        padding: 50px 20px;
+        /* Padding diperkecil */
+    }
+
+    /* Informasi */
+    .informasi{
+        flex-direction: column;
+        /* Gambar dan teks menjadi vertikal */
+    }
+
+    /* Gambar */
+    .informasi img{
+        max-width: 100%;
+        /* Gambar full */
+    }
+
+    /* Judul section */
+    .section-title h2{
+        font-size: 28px;
+        /* Ukuran judul diperkecil */
+    }
+
+    /* Cards */
+    .cards{
+        flex-direction: column;
+        /* Card menjadi vertikal */
+    }
+}
